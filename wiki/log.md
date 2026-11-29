@@ -2406,3 +2406,6 @@ relative_effort: 79
 - Beyond plan: none. 16km is the agreed ceiling.
 - Capacity: longest run of the year, 16.0km (previous 15.0km, 21 Nov) `[data, log]`, with 325m of climbing.
 - Review: Effort-led on hills, walking to keep it easy: exactly how a hilly long run should go. At the ceiling, not over it. Relative effort 79 is the week's biggest load, from the climbing.
+
+## [2026-11-29] review | Week 2 summary
+- Build week 2 summary written in `wiki/blocks/2026-11-build.md`: 36.0km in 5 runs, both gym sessions partial for time, Saturday rest, 16km hilly long run kept easy. Bests: front squat 70kg 3×5, trap bar 100kg at RPE 6–7. Next: slimmed Session B, back squat 100kg, 2×10min threshold in the long run.
