@@ -2389,3 +2389,20 @@ beyond_plan: none
 
 ## [2026-11-28] block | Build wk2: long run to Sunday
 - Long run moves to Sunday in place of the easy 6km `[stated, 2026-11-28]`. 14km planned, ceiling 16km under the spike rule; Jack's 18km would be +3km on the 4-week longest. Missed volume isn't made up.
+
+## [2026-11-29] run | Long run 16km, hilly, Devon — Build wk2
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 91
+distance_km: 16.01
+avg_pace: 5:42
+run_type: long
+relative_effort: 79
+```
+- Planned: Long 14km, slow and easy, moved from Saturday; up to 16km only if genuinely easy, 16km ceiling.
+- Done: "HILLY", kept easy throughout, walked when the effort went high `[stated, 2026-11-29]`. 16.01km in 91:19 moving (96:20 elapsed), 5:42/km, 325m gain, Teignbridge, 08:54 `[data, Strava 21163520916]`.
+- Beyond plan: none. 16km is the agreed ceiling.
+- Capacity: longest run of the year, 16.0km (previous 15.0km, 21 Nov) `[data, log]`, with 325m of climbing.
+- Review: Effort-led on hills, walking to keep it easy: exactly how a hilly long run should go. At the ceiling, not over it. Relative effort 79 is the week's biggest load, from the climbing.
