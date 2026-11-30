@@ -2409,3 +2409,6 @@ relative_effort: 79
 
 ## [2026-11-29] review | Week 2 summary
 - Build week 2 summary written in `wiki/blocks/2026-11-build.md`: 36.0km in 5 runs, both gym sessions partial for time, Saturday rest, 16km hilly long run kept easy. Bests: front squat 70kg 3×5, trap bar 100kg at RPE 6–7. Next: slimmed Session B, back squat 100kg, 2×10min threshold in the long run.
+
+## [2026-11-30] block | Build wk3 planned (30 Nov – 6 Dec)
+- Swansea Monday (amber warning: rest), easy 5km Tuesday morning before travelling, London Wednesday to Sunday `[stated, 2026-11-29, 2026-11-30]`. Session A Wednesday (back squat 100kg 3×5), strides Thursday, long run 15km with 2×10min threshold Saturday, slimmed Session B Sunday. ~36km. Pushed to the Running calendar.
