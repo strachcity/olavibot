@@ -2415,3 +2415,6 @@ relative_effort: 79
 
 ## [2026-12-01] block | Build wk3: Tuesday rest, runs to and from Wednesday's gym
 - Very tired from Swansea and Devon travel; Tuesday's easy run moves to Wednesday as 2×2.5km to and from Session A `[stated, 2026-12-01]`. Back squat 100kg only if the warm-up feels normal, else 95kg.
+
+## [2026-12-02] block | Build wk3: Session A to Friday
+- Rain Wednesday, Thursday tight for time `[stated, 2026-12-02]`: Wednesday easy 6km, Thursday easy 6km + strides, Session A Friday with runs to and from. Back squat 95kg unless the warm-up feels light, the day before the quality long run.
