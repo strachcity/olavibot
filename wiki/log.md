@@ -2444,3 +2444,20 @@ relative_effort: 15
 - Beyond plan: none.
 - Capacity: not reported.
 - Review: Easy, in the band. Easy 6km + strides tomorrow.
+
+## [2026-12-03] run | Easy 6.5km — Build wk3
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 36
+distance_km: 6.50
+avg_pace: 5:32
+run_type: easy
+relative_effort: 17
+```
+- Planned: Easy 6km + strides 4–6×20s.
+- Done: 6.50km in 35:59, 5:32/km, 14m gain, London, 18:53 `[data, Strava 21219454297]`. Strides: not reported.
+- Beyond plan: none.
+- Capacity: not reported.
+- Review: Easy, at the quick end of the band. Session A Friday with runs to and from; squats at 95kg unless the warm-up feels light.
