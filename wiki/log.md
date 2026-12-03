@@ -2418,3 +2418,29 @@ relative_effort: 79
 
 ## [2026-12-02] block | Build wk3: Session A to Friday
 - Rain Wednesday, Thursday tight for time `[stated, 2026-12-02]`: Wednesday easy 6km, Thursday easy 6km + strides, Session A Friday with runs to and from. Back squat 95kg unless the warm-up feels light, the day before the quality long run.
+
+## [2026-12-01] rest | Rest day, travel — Build wk3
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Rest (changed 1 Dec: very tired from travel).
+- Done: Rest `[stated, 2026-12-01]`.
+
+## [2026-12-02] run | Easy 6km, rain — Build wk3
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 34
+distance_km: 6.01
+avg_pace: 5:41
+run_type: easy
+relative_effort: 15
+```
+- Planned: Easy 6km (Session A moved to Friday for the rain).
+- Done: 6.01km in 34:14 moving (47:06 elapsed), 5:41/km, 37m gain, London, 19:31, rain, 9.6°C `[data, Strava 21206649866]`.
+- Beyond plan: none.
+- Capacity: not reported.
+- Review: Easy, in the band. Easy 6km + strides tomorrow.
