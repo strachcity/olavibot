@@ -2461,3 +2461,51 @@ relative_effort: 17
 - Beyond plan: none.
 - Capacity: not reported.
 - Review: Easy, at the quick end of the band. Session A Friday with runs to and from; squats at 95kg unless the warm-up feels light.
+
+## [2026-12-04] run | Easy — to gym (Session A)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 18
+distance_km: 3.02
+avg_pace: 5:52
+run_type: easy
+relative_effort: 4
+```
+- Planned: Easy 2.5km to the gym.
+- Done: 3.02km in 17:42, 5:52/km, 20:03 `[data, Strava 21230282922]`.
+- Review: Easy, as planned.
+
+## [2026-12-04] gym | Session A — Build wk3 (full gym)
+```yaml
+planned: partial
+rpe: 8
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 48
+gym: full
+session: A
+reactive_level: 3
+relative_effort: 8
+```
+- Planned: Back squat ramp, then 3×5 with set 1 at 100kg (all at 100 if RPE ≤7, sets 2–3 at 95 if RPE 8). High-knee step-up 3×8/leg @2×15kg + overhead press 3×6–8 @32.5kg + pull-ups 3×3 in the rests. Knee-drive hold + side plank with the last 2 pull-up sets.
+- Done: Ran to the gym. Back squat ramp and 3×5 @100kg, RPE 7–8, "felt good… really enjoyed it" `[stated, 2026-12-04]`. High-knee step-up + overhead press superset as planned, press @30kg because of the weights available `[stated]`. Then stopped and ran home: late (8.30pm start), didn't fancy more; feeling unwell, all above the neck `[stated, 2026-12-04]`. Pull-ups, knee-drive hold and side plank not done. Strava: 48 min, relative effort 8 `[data, Strava 21230282903]`.
+- Beyond plan: none. Press at 30kg is kit.
+- Capacity: back squat 100kg × 3×5, heaviest working sets on record (previous 95kg × 3×5, 20 Oct; 100kg × 1 set, 19 Nov).
+- Review: The key lift done and progressed, on a late night while getting a cold. Sets at RPE 7–8: under the effort rule the back squat holds at 100kg next odd week. Pull-ups missed again, this time by stopping early rather than by order. Early night; the long run tomorrow with a friend, sensibly.
+
+## [2026-12-04] run | Easy — home (Session A)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 18
+distance_km: 3.00
+avg_pace: 5:57
+run_type: easy
+relative_effort: 6
+```
+- Planned: Easy 2.5km home.
+- Done: 3.00km in 17:52, 5:57/km, 21:09 `[data, Strava 21230282980]`.
+- Review: Easy, as planned.
