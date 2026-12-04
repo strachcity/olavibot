@@ -49,6 +49,7 @@ Other `[data]`: 10k 39:52 (Apr 2024), 5k 17:55 on track (Jan 2025), HM 1:29 (May
 | Jun 2024 | 101km, ~15 laps | First attempt `[data]` `[stated]` |
 | Aug 2025 | ~7 hours / ~70km | "For fun, not serious" `[stated]` |
 | May 2026 | 127km, 19 laps | Serious attempt. DNF `[data]` |
+| Jun 2027 | — | **Booked**: Mackyard, 19 Jun, Culden Faw Estate, Henley-on-Thames. New location; first under official Backyard Ultra rules `[stated, 2026-12-04]` |
 
 **How May 2026 ended** `[stated]`: hip flexors failed first — couldn't lift the leg into a
 running position. Feet very sore. Then lost his head. Stomach issues overcome during the

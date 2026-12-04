@@ -16,6 +16,11 @@ not replacements for it.
 **Primary target: a 24-hour backyard ultra.** 24 laps of 6.706km, 161km. Best to date:
 19 laps / 127km (Mackyard, May 2026).
 
+**Booked: Mackyard Ultra, Sat 19 June 2027, Culden Faw Estate, Henley-on-Thames**
+`[stated, 2026-12-04]`. A new location, and his first race under official Backyard Ultra rules;
+"no outside assistance" on the poster `[stated, 2026-12-04]`. Target 24 laps, finishing by
+choice with reserve left, not because he's crashed `[stated, 2026-12-04]`. Timeline in §9.
+
 **Secondary, dormant: a sub-3 marathon.** No race booked; expect 12–16 weeks' notice.
 The all-round base is what a sub-3 block would sharpen. See §10.
 
@@ -415,9 +420,10 @@ shape of a phase; the block holds where he actually is.*
 - Threshold returns around week 6, volume held flat that fortnight.
 
 **Phase B — Base (≈3 → 9 months)**
-- Volume 45 → 65km/week, as the Achilles tolerates.
-- Weekly threshold; occasional speed session.
-- Long run toward 2.5–3 hours, varied terrain.
+- Volume 45 → ~70km/week, as the Achilles tolerates. *Changed 4 Dec 2026* `[stated]`: was
+  45 → 65; the ceiling now follows the 24-hour evidence below.
+- Weekly quality session (threshold, rotating); occasional speed session.
+- Long run toward 3–4 hours, varied terrain, inside the spike rule (§5).
 - Reactive work progresses.
 - Back-to-back long days introduced.
 
@@ -427,6 +433,38 @@ shape of a phase; the block holds where he actually is.*
 - Transition routine: eat / sit / feet / restart, rehearsed until automatic.
 - Foot management as a tested system.
 - Back-to-back long days at lap pace.
+- Volume toward the range recreational 24-hour runners train at: ~85km/week typical, peak
+  weeks 85–95 **[I]**. Volume is a weak predictor of 24-hour distance; the longest training
+  run is a strong one **[I]** (`references/evidence-ultra-volume.md`).
+- Longest run toward 50–55km, ~60 if the spike rule allows. The evidence recommends ~60km
+  **[I]**; the spike rule (§5) is not bent to get there.
+- The weekly quality session stays. Marathon PB is the other strong predictor of 24-hour
+  distance, the furthest backyard runners were the most economical, and faster laps buy rest
+  **[I]** `[stated, 2026-12-04]`: Jack enjoys it.
+- Gym to maintenance: one heavy session a week can hold strength **[W/I]**.
+- The big rehearsal tests reserve: HR at lap pace and RPE in the last laps against the first
+  **[H]**.
+- Taper ~2 weeks, volume cut 41–60%, intensity and frequency held **[W]**.
+
+### Backyard 2027 timeline
+Agreed 4 Dec 2026 `[stated]`. Dates are block boundaries, adjusted when each block is planned.
+Weekly km are the shape, not a target to hit regardless.
+
+| Block | Dates | Phase | Weekly km | Long run | Focus |
+|---|---|---|---|---|---|
+| Build | to 27 Dec 2026 | B | 36–40 | 15–16km | As planned |
+| Base 1 | 28 Dec → 7 Feb | B | 40 → 55 | 18 → 26km | Volume up, mostly easy; a midweek medium-long run appears; weekly quality |
+| Base 2 | 8 Feb → 28 Mar | B | 55 → 70 | 26 → 36km | Back-to-back weekends; hills and trails; quality kept |
+| Specific 1 | 29 Mar → 9 May | C | 70 → 85 | 36 → 48km | Lap rehearsals on the hour, restarts, transitions, feet; gym to maintenance |
+| Specific 2 | 10 May → 6 Jun | C | 85–95 peak | 50–55km rehearsal ~16 May | The big rehearsal (~8 laps, with crew); HR drift test |
+| Taper | 7 → 18 Jun | C | ~40–50 | ≤20km | Cut 41–60%, hold quality and strides |
+| Race | Sat 19 Jun | | | | 24 laps, with reserve |
+| Recovery | 21 Jun → 4 Jul | — | 0 → 15 | — | No running week 1; walking, cycling, calf work from week 2 |
+| Return | 5 Jul → 2 Aug | — | 15 → 40 | 8 → 14km | Runs per week climb slowly, Achilles rules. Protocol to be written (§13) |
+
+Weak points: no study covers the ramp from ~40km to a first 24-hour, so the shape is
+judgement held by the spike rule **[H]**. 85–95km means 6–7 runs a week or doubles, ~9h of
+running; adherence decides that more than any study.
 
 ---
 
@@ -494,6 +532,13 @@ a separate test. Sources: `references/evidence-gym-pool.md`, `evidence-endurance
   three answers are most of what separates normal anatomy from Haglund's, and they cost
   nothing. Same appointment as the above.
 - **Baseline tests** (§12) — not yet done. See `tests.md`.
-- **Which backyard event and when** — sets Phase C.
+- ~~Which backyard event and when~~ — resolved 4 Dec 2026: Mackyard, 19 Jun 2027 (§1).
+- **Official Backyard Ultra rules at Henley** — what crew may do and where, and whether the
+  course changes at night. Read the race rules before Phase C. Jack will have a few people,
+  not a thorough crew, and could prepare them `[stated, 2026-12-04]`: a written crew brief
+  belongs in Specific 1.
+- **No post-ultra return protocol.** The July 2026 flare came out of the return from the last
+  backyard (`observations.md`). Write it before June.
+- **No backyard taper evidence.** The 41–60% rule comes from shorter events.
 - **Olavi.** He lifts meaningfully heavier with a trainer present (squat 3×110kg vs 100kg
   solo, deadlift 6×100kg vs 8×80kg).

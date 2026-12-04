@@ -2461,3 +2461,26 @@ relative_effort: 17
 - Beyond plan: none.
 - Capacity: not reported.
 - Review: Easy, at the quick end of the band. Session A Friday with runs to and from; squats at 95kg unless the warm-up feels light.
+
+## [2026-12-04] ingest | Research pass 8: volume and long runs for a 24-hour backyard
+Run at Jack's request: base peak volume, and all training, on evidence `[stated, 2026-12-04]`.
+File: `raw/research/08-ultra-volume.md`. Summary in `references/evidence-ultra-volume.md`. Takeaways:
+- Recreational 24-hour runners train ~86km/week; 100-mile finishers peak at 105–161km (interquartile). **I**
+- Weekly volume is a weak predictor of 24-hour distance; the longest training run (~60km
+  recommended) and marathon PB are the strong ones. **I**
+- Backyard runners who went furthest were more economical and their HR didn't drift late on. **I**
+- All observational; nothing on ramp rate from a ~40km base, strength work, or post-race return.
+
+## [2026-12-04] model | Mackyard 2027 booked; backyard timeline
+- Booked: Mackyard Ultra, Sat 19 Jun 2027, Culden Faw Estate, Henley-on-Thames. New location,
+  first race under official Backyard Ultra rules, "no outside assistance" `[stated, 2026-12-04]`.
+  Target 24 laps, finishing by choice with reserve `[stated, 2026-12-04]`. A few people as crew,
+  who he could prepare `[stated, 2026-12-04]`.
+- `training-model.md` §9: Phase B volume 45 → ~70 (was 45 → 65); Phase C adds peak weeks 85–95,
+  long run to 50–55km (~60 if the spike rule allows), weekly quality kept (Jack enjoys it
+  `[stated, 2026-12-04]`), gym to maintenance, HR-drift rehearsal, 2-week taper. Dated timeline
+  Build → Return added. Phase C starts 29 Mar 2027.
+- §1 and `athlete.md` record the race. §13: race rules, crew brief, post-ultra return protocol
+  and backyard taper added as open questions.
+- Corrected in conversation: my first outline capped peak at 70–80km on judgement alone; Jack
+  asked for evidence, and the research put it higher.
