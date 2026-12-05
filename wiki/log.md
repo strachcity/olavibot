@@ -2509,3 +2509,22 @@ relative_effort: 6
 - Planned: Easy 2.5km home.
 - Done: 3.00km in 17:52, 5:57/km, 21:09 `[data, Strava 21230282980]`.
 - Review: Easy, as planned.
+
+## [2026-12-05] run | Long run with 2×10min threshold, with Luka — Build wk3
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: 5km extra looking for snood
+duration_min: 111
+distance_km: 20.00
+avg_pace: 5:32
+run_type: long
+relative_effort: 66
+hard_km: 4.42
+hard_min: 20
+```
+- Planned: Long 15km: 4km easy, 2×10min at threshold effort, 2min jog, easy to 15km. 15km ceiling.
+- Done: Watch workout `[data, Jack's screenshot]`: warm-up 4.81km at 5:32; rep 1 10:00, 2.19km at 4:34; 2:00 recovery (0.20km); rep 2 10:00, 2.23km at 4:30; 2:00 recovery (0.18km); then 6.00km at 5:13; workout total 15.60km in 1:21:58. Luka paced the reps `[stated, 2026-12-05]`. Then an extra lap to find a lost snood `[stated]`. Strava for the whole run: 20.00km in 1:50:48 moving (2:02:34 elapsed), 5:32/km, 77m gain, Victoria Park, 8°C `[data, Strava 21234837794]`. Above-the-neck cold the night before `[stated, 2026-12-04]`.
+- Beyond plan: ~5km over the 15km ceiling, the snood lap.
+- Capacity: longest run of the year, 20.0km (previous 16.0km, 29 Nov) `[data, log]`. Reps even at 4:34 and 4:30, matching the 14 Nov test pace.
+- Review: The planned session was spot on: 2×10min evenly paced at threshold, inside 15.6km. The total then went to 20km, +4km on the 4-week longest, which the spike rule caps at 1–2km, and while coming down with a cold. A reason, not a choice, but the load is real: relative effort 66. Sunday's Session B: pogos only, deadlift held at 100kg.
