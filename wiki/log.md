@@ -2544,3 +2544,6 @@ relative_effort: 4
 - Beyond plan: none.
 - Capacity: not measured.
 - Review: Kept the twice-a-week habit with a session sized to a cold, the right trade. Deadlift returns to 100kg next odd week if the cold has cleared.
+
+## [2026-12-06] review | Week 3 summary
+- Build week 3 summary in `wiki/blocks/2026-11-build.md`: 38.5km in 5 runs, gym 2/2 both partial. Back squat 100kg 3×5; 2×10min threshold even at 4:34/4:30. Saturday went to 20km (snood), beyond the spike rule, with a cold coming. Next week depends on the cold.
