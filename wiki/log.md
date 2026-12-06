@@ -2528,3 +2528,19 @@ hard_min: 20
 - Beyond plan: ~5km over the 15km ceiling, the snood lap.
 - Capacity: longest run of the year, 20.0km (previous 16.0km, 29 Nov) `[data, log]`. Reps even at 4:34 and 4:30, matching the 14 Nov test pace.
 - Review: The planned session was spot on: 2×10min evenly paced at threshold, inside 15.6km. The total then went to 20km, +4km on the 4-week longest, which the spike rule caps at 1–2km, and while coming down with a cold. A reason, not a choice, but the load is real: relative effort 66. Sunday's Session B: pogos only, deadlift held at 100kg.
+
+## [2026-12-06] gym | Session B — Build wk3 (home gym, light, cold)
+```yaml
+planned: partial
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 45
+session: B
+reactive_level: 3
+relative_effort: 4
+```
+- Planned: Session B (full gym) with runs to and from; changed on the day to a 15-minute home-gym minimum because of a cold (blocked nose, above the neck) and 20km the day before: deadlift ramp, 2×5 @80kg, single-leg calf raise 2×10/leg.
+- Done: Lots of mobility, deadlift ramp, then 3×5 @80kg `[stated, 2026-12-06]`. Walked to the shops after, no runs to and from. Calf raises not mentioned. Strava: 45 min, relative effort 4 `[data, Strava 21254397043]`.
+- Beyond plan: none.
+- Capacity: not measured.
+- Review: Kept the twice-a-week habit with a session sized to a cold, the right trade. Deadlift returns to 100kg next odd week if the cold has cleared.
