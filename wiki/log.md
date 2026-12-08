@@ -2565,3 +2565,7 @@ beyond_plan: none
 ```
 - Planned: Session A.
 - Done: Rest, with a cold `[stated, 2026-12-08]`. Session A moves to Wednesday.
+
+## [2026-12-08] block | Build wk4 planned by feel; 20km with boss next Wednesday
+- Rest Monday and Tuesday (cold). Session A Wednesday, easy 6–8km Thursday and 5–7km Friday by feel, long run 16–18km Saturday with an optional tempo inside it if the cold clears, slimmed Session B Sunday with trap bar 105kg `[stated, 2026-12-08]`. ~34–43km.
+- Week 5: 20km with Jack's boss on Wednesday 16 Dec in Swansea `[stated, 2026-12-08]`. To plan around the tests.
