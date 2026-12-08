@@ -2547,3 +2547,21 @@ relative_effort: 4
 
 ## [2026-12-06] review | Week 3 summary
 - Build week 3 summary in `wiki/blocks/2026-11-build.md`: 38.5km in 5 runs, gym 2/2 both partial. Back squat 100kg 3×5; 2×10min threshold even at 4:34/4:30. Saturday went to 20km (snood), beyond the spike rule, with a cold coming. Next week depends on the cold.
+
+## [2026-12-07] rest | Rest day, cold — Build wk4
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Rest (busy Monday night).
+- Done: Rest, with a cold `[stated, 2026-12-08]`.
+
+## [2026-12-08] rest | Rest day, cold — Build wk4
+```yaml
+planned: no
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Session A.
+- Done: Rest, with a cold `[stated, 2026-12-08]`. Session A moves to Wednesday.
