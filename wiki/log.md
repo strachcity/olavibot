@@ -2569,3 +2569,6 @@ beyond_plan: none
 ## [2026-12-08] block | Build wk4 planned by feel; 20km with boss next Wednesday
 - Rest Monday and Tuesday (cold). Session A Wednesday, easy 6–8km Thursday and 5–7km Friday by feel, long run 16–18km Saturday with an optional tempo inside it if the cold clears, slimmed Session B Sunday with trap bar 105kg `[stated, 2026-12-08]`. ~34–43km.
 - Week 5: 20km with Jack's boss on Wednesday 16 Dec in Swansea `[stated, 2026-12-08]`. To plan around the tests.
+
+## [2026-12-09] block | Build wk4: Session A to Friday
+- Slow runs Wednesday and Thursday, Session A Friday, long run Saturday, Session B with runs Sunday: two gym sessions kept `[stated, 2026-12-09]`.
