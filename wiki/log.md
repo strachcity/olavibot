@@ -2572,3 +2572,35 @@ beyond_plan: none
 
 ## [2026-12-09] block | Build wk4: Session A to Friday
 - Slow runs Wednesday and Thursday, Session A Friday, long run Saturday, Session B with runs Sunday: two gym sessions kept `[stated, 2026-12-09]`.
+
+## [2026-12-09] run | Easy 6km, slow — Build wk4
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 40
+distance_km: 6.07
+avg_pace: 6:40
+run_type: easy
+relative_effort: 13
+```
+- Planned: Easy run, slow, by feel (getting over a cold; Session A moved to Friday).
+- Done: 6.07km in 40:29, 6:40/km, 16m gain, London, 19:20 `[data, Strava 21290594906]`.
+- Beyond plan: none.
+- Review: Properly slow, as planned while the cold clears.
+
+## [2026-12-10] run | Easy 6km, slow — Build wk4
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 37
+distance_km: 6.01
+avg_pace: 6:11
+run_type: easy
+relative_effort: 23
+```
+- Planned: Easy run, slow, 6–8km by feel.
+- Done: 6.01km in 37:11, 6:11/km, 15m gain, London, 19:50, wind 19km/h `[data, Strava 21303316457]`.
+- Beyond plan: none.
+- Review: Easy, at the bottom of the planned range. Session A tonight, long run tomorrow.
