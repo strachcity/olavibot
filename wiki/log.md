@@ -2604,3 +2604,6 @@ relative_effort: 23
 - Done: 6.01km in 37:11, 6:11/km, 15m gain, London, 19:50, wind 19km/h `[data, Strava 21303316457]`.
 - Beyond plan: none.
 - Review: Easy, at the bottom of the planned range. Session A tonight, long run tomorrow.
+
+## [2026-12-11] block | Build wk4: Session A and long run together on Saturday
+- Friday rest; Saturday run to the gym, Session A, then a slow 16km from the gym `[stated, 2026-12-11]`. Lift first, run slow, no tempo. Sunday's Session B stays; pogos only and trap bar 100kg if legs are heavy.
