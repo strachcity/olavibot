@@ -2607,3 +2607,61 @@ relative_effort: 23
 
 ## [2026-12-11] block | Build wk4: Session A and long run together on Saturday
 - Friday rest; Saturday run to the gym, Session A, then a slow 16km from the gym `[stated, 2026-12-11]`. Lift first, run slow, no tempo. Sunday's Session B stays; pogos only and trap bar 100kg if legs are heavy.
+
+## [2026-12-11] rest | Rest day — Build wk4
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Rest (changed 11 Dec; Session A moved into Saturday).
+- Done: Rest `[stated, 2026-12-11]`.
+
+## [2026-12-12] run | Easy — to gym (Session A)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 18
+distance_km: 3.09
+avg_pace: 5:56
+run_type: easy
+relative_effort: 7
+```
+- Planned: Easy 2.5km to the gym, as the warm-up.
+- Done: 3.09km in 18:21, 5:56/km, 2°C, 09:05 `[data, Strava 21318748587]`.
+- Review: Easy, as planned.
+
+## [2026-12-12] gym | Session A — Build wk4 (full gym)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 60
+gym: full
+session: A
+reactive_level: 3
+relative_effort: 11
+```
+- Planned: Front squat ramp, then 70kg 3×5 (even week, ceiling 70kg). Bulgarian split squat 3×8/leg @2×17.5kg + overhead press 3×6–8 @32.5kg + pull-ups 3×3 in the rests. Knee-drive hold 3×20s/side + side plank 3×30s/side with the last 2 pull-up sets.
+- Done: Exactly as planned `[stated, 2026-12-12]`. Strava: 60 min, relative effort 11 `[data, Strava 21318748566]`.
+- Beyond plan: none.
+- Capacity: first complete Session A of the block, pull-ups included. Overhead press 32.5kg × 3×6–8, up from 30kg.
+- Review: Every slot done, in 60 min, with a long run straight after: the reordered Session A did its job. Front squat RPE not given, so 70kg holds next even week unless Jack says it was RPE 7 or easier.
+
+## [2026-12-12] run | Long run 17km after Session A — Build wk4
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: 1km over the 16km
+duration_min: 98
+distance_km: 17.00
+avg_pace: 5:46
+run_type: long
+relative_effort: 75
+```
+- Planned: Slow 16km from the gym after Session A, ~6:00/km or slower, no tempo.
+- Done: 17.00km in 1:38:03 moving (1:45:39 elapsed), 5:46/km, 83m gain, 3.5°C, 10:24 `[data, Strava 21318749975]`. Strava titles "3/20" and "17/20": 20km of running on the day with the run to the gym `[data, Strava]`.
+- Beyond plan: 1km over the 16km, rounding the day to 20km.
+- Capacity: 20.1km of running plus a full Session A in one morning.
+- Review: Done after lifting, a little quicker than the ~6:00 asked (5:46) and 1km longer, rounding to 20 for the day. Within the spike rule (20km longest, 5 Dec). Session B tomorrow: pogos only and trap bar 100kg if legs are heavy.
