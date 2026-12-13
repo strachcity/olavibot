@@ -2715,3 +2715,6 @@ relative_effort: 15
 
 ## [2026-12-13] review | Week 4 summary
 - Build week 4 summary in `wiki/blocks/2026-11-build.md`: 41.5km in 6 runs, the block's biggest; gym 2/2 with the first complete Session A and trap bar 105kg. New Session B layout worked. Next: test week around Wednesday's 20km in Swansea.
+
+## [2026-12-13] block | Build wk5 planned: test week around the 20km
+- Swansea Mon–Wed with 20km with Jack's boss on Wednesday, busy Thursday evening, London gym Friday to Sunday `[stated, 2026-12-13]`. Squat triple Friday (Session A), threshold retest Saturday, calf max + deadlift triple Sunday (Session B). ~41km. Heavy-triple protocol added to `tests.md`. Front squat and trap bar were RPE 7 `[stated, 2026-12-13]`: both rise next even week. Pushed to the Running calendar.

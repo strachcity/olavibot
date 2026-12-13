@@ -17,6 +17,13 @@ Two results are gates, not information:
 
 Add protocol detail here as tests actually get run, not before.
 
+**Heavy triple (back squat, conventional deadlift)** (first run: week 5 of Build, 18 and 20 Dec
+2026). Source: `raw/research/05-strength-testing.md`, estimated 1RM by Epley **[I]**.
+- Usual ramp, then triples in 5kg jumps from the current working load, 3–5 min rest.
+- Stop at the triple that is RPE 9 (one rep left), or when bar speed drops noticeably or form
+  slips. No grinding, no misses.
+- Estimated 1RM = load × 1.1 (Epley, 3 reps). Record the load, the RPE and the estimate.
+
 ## Protocols
 
 **Single-leg heel raise to fatigue** (first run: baseline, 7 Oct 2026). Source:
