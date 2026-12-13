@@ -2712,3 +2712,6 @@ relative_effort: 15
 - Planned: Easy 2.5km home.
 - Done: 7.00km in 42:00 moving, 6:00/km, 17:49 `[data, Strava 21335394427]`; longer to pick something up `[stated, 2026-12-13]`.
 - Review: Easy pace. An errand, not training extra.
+
+## [2026-12-13] review | Week 4 summary
+- Build week 4 summary in `wiki/blocks/2026-11-build.md`: 41.5km in 6 runs, the block's biggest; gym 2/2 with the first complete Session A and trap bar 105kg. New Session B layout worked. Next: test week around Wednesday's 20km in Swansea.
