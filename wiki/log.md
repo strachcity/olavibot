@@ -2665,3 +2665,50 @@ relative_effort: 75
 - Beyond plan: 1km over the 16km, rounding the day to 20km.
 - Capacity: 20.1km of running plus a full Session A in one morning.
 - Review: Done after lifting, a little quicker than the ~6:00 asked (5:46) and 1km longer, rounding to 20 for the day. Within the spike rule (20km longest, 5 Dec). Session B tomorrow: pogos only and trap bar 100kg if legs are heavy.
+
+## [2026-12-13] run | Easy — to gym (Session B)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 14
+distance_km: 2.33
+avg_pace: 5:47
+run_type: easy
+relative_effort: 11
+```
+- Planned: Easy 2.5km to the gym.
+- Done: 2.33km in 13:31, 5:47/km, 16:23 `[data, Strava 21335394211]`.
+- Review: Easy, as planned.
+
+## [2026-12-13] gym | Session B — Build wk4 (full gym)
+```yaml
+planned: partial
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 70
+gym: full
+session: B
+reactive_level: 3
+relative_effort: 10
+```
+- Planned: New Session B layout: warm-up with Nordic 2×3 + Copenhagen 2×20s/side; pogos 3×10 + low box jumps 3×5; trap bar 105kg 3×5 (100kg if legs heavy); single-leg + seated calf 45kg superset; bench 50kg + row 50kg superset.
+- Done: New warm-up "worked" `[stated, 2026-12-13]`. Pogos missed `[stated]`. Everything else as planned, trap bar 3×5 @105kg `[stated]`. Strava: 70 min, relative effort 10 `[data, Strava 21335394207]`.
+- Beyond plan: none.
+- Capacity: trap bar 105kg × 3×5, heaviest on record (previous 100kg, 26 Nov). Nordics done for the first time since 13 Nov, in the warm-up.
+- Review: The new layout did what it was for: Nordics, Copenhagen, bench and row all done, under 75 min, the day after 20km plus Session A. Partial only for the pogos. Trap bar RPE not given, so 105kg holds next even week unless Jack says RPE 7 or easier.
+
+## [2026-12-13] run | Easy — home via an errand (Session B)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: 4.5km extra to pick something up
+duration_min: 42
+distance_km: 7.00
+avg_pace: 6:00
+run_type: easy
+relative_effort: 15
+```
+- Planned: Easy 2.5km home.
+- Done: 7.00km in 42:00 moving, 6:00/km, 17:49 `[data, Strava 21335394427]`; longer to pick something up `[stated, 2026-12-13]`.
+- Review: Easy pace. An errand, not training extra.
