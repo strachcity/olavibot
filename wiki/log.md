@@ -2718,3 +2718,19 @@ relative_effort: 15
 
 ## [2026-12-13] block | Build wk5 planned: test week around the 20km
 - Swansea Mon–Wed with 20km with Jack's boss on Wednesday, busy Thursday evening, London gym Friday to Sunday `[stated, 2026-12-13]`. Squat triple Friday (Session A), threshold retest Saturday, calf max + deadlift triple Sunday (Session B). ~41km. Heavy-triple protocol added to `tests.md`. Front squat and trap bar were RPE 7 `[stated, 2026-12-13]`: both rise next even week. Pushed to the Running calendar.
+
+## [2026-12-14] run | Easy 6km, rain, Swansea — Build wk5
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 34
+distance_km: 6.02
+avg_pace: 5:35
+run_type: easy
+relative_effort: 20
+```
+- Planned: Easy 6km, Swansea.
+- Done: 6.02km in 33:35, 5:35/km, 18m gain, 18:26, rain, wind 20km/h `[data, Strava 21346025705]`. "A bit quick" because it was pouring and windy, but kept HR down `[stated, 2026-12-14]`.
+- Beyond plan: none.
+- Review: 5:35 is inside the easy band, and HR kept low by Jack's account. Rest tomorrow, 20km with his boss Wednesday.
