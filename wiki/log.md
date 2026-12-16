@@ -2734,3 +2734,19 @@ relative_effort: 20
 - Done: 6.02km in 33:35, 5:35/km, 18m gain, 18:26, rain, wind 20km/h `[data, Strava 21346025705]`. "A bit quick" because it was pouring and windy, but kept HR down `[stated, 2026-12-14]`.
 - Beyond plan: none.
 - Review: 5:35 is inside the easy band, and HR kept low by Jack's account. Rest tomorrow, 20km with his boss Wednesday.
+
+## [2026-12-16] run | Long run 14km with boss, Swansea — Build wk5
+```yaml
+planned: partial
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 77
+distance_km: 14.06
+avg_pace: 5:29
+run_type: long
+relative_effort: 45
+```
+- Planned: 20km easy with Jack's boss, Swansea, conversational.
+- Done: 14.06km in 77:00, 5:29/km, 44m gain, 06:25, rain `[data, Strava 21363006091]`. Cut short: rainy and tired; kept a good pace with a good heart rate `[stated, 2026-12-16]`.
+- Beyond plan: none.
+- Review: 6km short of the plan, by choice, two days before the test weekend. Tired legs before a squat test are the bigger cost, so stopping was sensible. Rest tomorrow; squat triple Friday.
