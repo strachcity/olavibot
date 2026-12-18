@@ -2750,3 +2750,6 @@ relative_effort: 45
 - Done: 14.06km in 77:00, 5:29/km, 44m gain, 06:25, rain `[data, Strava 21363006091]`. Cut short: rainy and tired; kept a good pace with a good heart rate `[stated, 2026-12-16]`.
 - Beyond plan: none.
 - Review: 6km short of the plan, by choice, two days before the test weekend. Tired legs before a squat test are the bigger cost, so stopping was sensible. Rest tomorrow; squat triple Friday.
+
+## [2026-12-18] block | Build: tests moved to week 6
+- Tests moved to next week `[stated, 2026-12-18]`: back squat triple Monday 21, calf max + deadlift triple Wednesday 23 (no gym on the 24th), threshold retest at home on 26 or 27 Dec. This weekend: Session A with 15km Saturday, Session B Sunday, anchors held at 2×5 @90kg so the tests are fresh. Calendar updated.
