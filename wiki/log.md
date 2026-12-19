@@ -2753,3 +2753,69 @@ relative_effort: 45
 
 ## [2026-12-18] block | Build: tests moved to week 6
 - Tests moved to next week `[stated, 2026-12-18]`: back squat triple Monday 21, calf max + deadlift triple Wednesday 23 (no gym on the 24th), threshold retest at home on 26 or 27 Dec. This weekend: Session A with 15km Saturday, Session B Sunday, anchors held at 2×5 @90kg so the tests are fresh. Calendar updated.
+
+## [2026-12-17] rest | Rest day — Build wk5
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Rest (busy evening, recovery from Wednesday's run).
+- Done: Rest. No Strava activity `[data, Strava]`.
+
+## [2026-12-18] rest | Rest day, tests moved — Build wk5
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Session A + back squat triple test; changed on the day to rest, tests moved to week 6 `[stated, 2026-12-18]`.
+- Done: Rest; a short run was considered but not done `[stated, 2026-12-19]`.
+
+## [2026-12-19] run | Easy — to gym (Session A)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 17
+distance_km: 3.08
+avg_pace: 5:40
+run_type: easy
+relative_effort: 8
+```
+- Planned: Easy ~3km to the gym, the first part of 15km in total for the day `[stated, 2026-12-19]`.
+- Done: 3.08km in 17:27, 5:40/km, rain, 10:26 `[data, Strava 21398252289]`.
+- Review: Easy, as planned.
+
+## [2026-12-19] gym | Session A — Build wk5, light before tests (full gym)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 54
+gym: full
+session: A
+reactive_level: 3
+relative_effort: 11
+```
+- Planned: Back squat 2×5 @90kg only (squat test Monday). High-knee step-up 3×8/leg @2×15kg + overhead press 3×6–8 @32.5kg + pull-ups 3×3 in the rests. Knee-drive hold 3×20s/side + side plank 3×30s/side.
+- Done: "All done" `[stated, 2026-12-19]`, so as planned; no set detail or RPE given. Strava: 54 min, relative effort 11 `[data, Strava 21398252263]`.
+- Beyond plan: none.
+- Capacity: step-ups up to 2×15kg, if done as planned.
+- Review: Light anchor taken as agreed, after Jack first wanted 100kg and chose 90 once the reason was clear `[stated, 2026-12-19]`. Squat test Monday.
+
+## [2026-12-19] run | Easy 12km after Session A — Build wk5
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 67
+distance_km: 12.01
+avg_pace: 5:36
+run_type: long
+relative_effort: 33
+```
+- Planned: 12km easy from the gym, 15km in total for the day `[stated, 2026-12-19]`.
+- Done: 12.01km in 1:07:20 moving, 5:36/km, 61m gain, rain, wind 16km/h, 11:38 `[data, Strava 21398252720]`.
+- Beyond plan: none.
+- Review: 15.1km for the day after the gym, inside the easy band. Session B tomorrow with the deadlift held at 2×5 @90kg.
