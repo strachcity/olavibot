@@ -2799,10 +2799,11 @@ reactive_level: 3
 relative_effort: 11
 ```
 - Planned: Back squat 2×5 @90kg only (squat test Monday). High-knee step-up 3×8/leg @2×15kg + overhead press 3×6–8 @32.5kg + pull-ups 3×3 in the rests. Knee-drive hold 3×20s/side + side plank 3×30s/side.
-- Done: "All done" `[stated, 2026-12-19]`, so as planned; no set detail or RPE given. Strava: 54 min, relative effort 11 `[data, Strava 21398252263]`.
+- Done: "All done" `[stated, 2026-12-19]`. High-knee step-up 3×8/leg @2×15kg, "great" `[stated, 2026-12-19]`. Overhead press 3×6 @32.5kg `[stated]`. Strava: 54 min, relative effort 11 `[data, Strava 21398252263]`.
 - Beyond plan: none.
-- Capacity: step-ups up to 2×15kg, if done as planned.
-- Review: Light anchor taken as agreed, after Jack first wanted 100kg and chose 90 once the reason was clear `[stated, 2026-12-19]`. Squat test Monday.
+- Capacity: step-ups up to 2×15kg, felt great. Overhead press 32.5kg × 3×6, bottom of the 6–8 range.
+- Review: Light anchor taken as agreed, after Jack first wanted 100kg and chose 90 once the reason was clear `[stated, 2026-12-19]`. Squat test Monday. Press holds at 32.5kg until 3×8; step-ups to 2×17.5kg next odd week if every set stays RPE 7 or easier.
+- Corrected 2026-12-19: step-ups "great" and press 3×6 added (Jack).
 
 ## [2026-12-19] run | Easy 12km after Session A — Build wk5
 ```yaml
