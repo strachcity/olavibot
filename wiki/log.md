@@ -2820,3 +2820,58 @@ relative_effort: 33
 - Done: 12.01km in 1:07:20 moving, 5:36/km, 61m gain, rain, wind 16km/h, 11:38 `[data, Strava 21398252720]`.
 - Beyond plan: none.
 - Review: 15.1km for the day after the gym, inside the easy band. Session B tomorrow with the deadlift held at 2×5 @90kg.
+
+## [2026-12-15] rest | Rest day — Build wk5
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Rest, before the Wednesday run.
+- Done: Rest. No Strava activity `[data, Strava]`.
+
+## [2026-12-20] run | Easy — to gym (Session B)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 18
+distance_km: 3.05
+avg_pace: 5:45
+run_type: easy
+relative_effort: 11
+```
+- Planned: Easy 2.5km to the gym.
+- Done: 3.05km in 17:33, 5:45/km, 16:50 `[data, Strava 21413296822]`.
+- Review: Easy, as planned.
+
+## [2026-12-20] gym | Session B — Build wk5, light before tests (full gym)
+```yaml
+planned: partial
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 51
+gym: full
+session: B
+reactive_level: 3
+relative_effort: 7
+```
+- Planned: Warm-up with Nordic 2×3 + Copenhagen 2×20s/side; pogos 3×10 + low box jumps 3×5; conventional deadlift 2×5 @90kg only (test Wednesday); calf superset 2 sets; bench 3×8 + row 3×8; RDL 2×8 @50kg.
+- Done: Warm-up, jumps, deadlift and calf work done `[stated, 2026-12-20]`, no detail given. Bench, row and RDL not done: no time `[stated]`. Strava: 51 min, relative effort 7 `[data, Strava 21413296785]`.
+- Beyond plan: none.
+- Review: Everything that feeds the tests done; the upper-body superset and the RDL dropped. RDL hasn't been done since 22 Nov, so its gradual restart is still to start. Squat triple test tomorrow.
+
+## [2026-12-20] run | Easy — home (Session B)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 17
+distance_km: 3.08
+avg_pace: 5:39
+run_type: easy
+relative_effort: 6
+```
+- Planned: Easy 2.5km home.
+- Done: 3.08km in 17:23, 5:39/km, 17:59 `[data, Strava 21413296648]`.
+- Review: Easy, as planned.
