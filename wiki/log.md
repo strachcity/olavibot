@@ -2875,3 +2875,6 @@ relative_effort: 6
 - Planned: Easy 2.5km home.
 - Done: 3.08km in 17:23, 5:39/km, 17:59 `[data, Strava 21413296648]`.
 - Review: Easy, as planned.
+
+## [2026-12-20] review | Week 5 summary
+- Build week 5 summary in `wiki/blocks/2026-11-build.md`: 41.3km in 6 runs, gym 2/2 (B partial), tests moved to week 6, no quality run. Next: squat test Monday, calf + deadlift Wednesday, threshold retest 26/27 Dec.
