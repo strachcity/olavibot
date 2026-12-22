@@ -53,7 +53,7 @@ version, so height is approximate.
 | Easy pace @ fixed HR | — |
 | Threshold 3×10min — pace / HR | **~4:30 → 4:25 → 4:20/km** (GPS segments), HR ~153 → 160 → 166. Full sentences throughout `[stated]`, so at or below threshold. A floor, not a ceiling. Victoria Park, −1°C, with a partner, paced off his watch; the 4:40–4:50 he thought he ran was wrong `[stated, 2026-11-14]`. **Recoveries were 2 min walking, not jogging** `[stated, 2026-11-14]`. That's slightly easier than the protocol, so keep it the same next time or note the difference |
 | 5k | **21:28** (4:18/km), 30 Oct, Victoria Park. Tired, sore throat, 1km warm-up, first mile 4:07/km then faded; stitch throughout `[data, Strava]` `[stated]`. PB 17:55 (Jan 2025) |
-| Squat e1RM / Deadlift e1RM | — |
+| Squat e1RM / Deadlift e1RM | Squat **~126kg** from 115kg × 3 at RPE 9, 21 Dec (Build wk6), Epley `[stated, data]`. Deadlift: due 23 Dec |
 | Heel raise L / R (reps, height start → end, work) | **40 / 43** reps, box edge, start of Session A. No height or work data. Symmetry 93% on reps. Ended on calf cramp, no Achilles pain `[stated, 2026-10-28]` |
 | Seated calf raise (× bodyweight) | **90kg single = 1.14×** (79kg). Full range, start of Session B, the day after the threshold test. Stopped when reps felt rushed `[stated, 2026-11-15]` |
 | Hip flexion (hanging knee raise) | ≥10, a floor not a max: stopped for cold arms `[stated, 2026-10-28]`. Retest after a shoulder warm-up |
