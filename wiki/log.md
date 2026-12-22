@@ -2881,3 +2881,56 @@ relative_effort: 6
 
 ## [2026-12-22] model | Session A: knee-drive hold and side plank into the warm-up
 - Jack: the side plank and knee-drive hold are bodyweight, easy, and boring at the end of a session, so they go in the warm-up `[stated, 2026-12-22]`. 2 sets each in the warm-up; Session A now ends with the pull-ups. Block and `programme-session` updated, zip rebuilt.
+
+## [2026-12-21] run | Easy — to gym (Session A, squat test)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 19
+distance_km: 3.03
+avg_pace: 6:23
+run_type: easy
+relative_effort: 10
+```
+- Planned: Easy run to the gym.
+- Done: 3.03km in 19:23, 6:23/km, rain, 17:56 `[data, Strava 21434554813]`.
+- Review: Easy, as planned.
+
+## [2026-12-21] gym | Session A + back squat triple test — Build wk6 (full gym)
+```yaml
+planned: yes
+rpe: 9
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 53
+gym: full
+session: A
+reactive_level: 3
+relative_effort: 12
+```
+- Planned: Back squat heavy triple test (ramp, then triples in 5kg jumps from 100kg; stop at RPE 9 or when bar speed drops), then step-up 3×8/leg @2×15kg + overhead press 32.5kg + pull-ups; knee-drive hold + side plank.
+- Done: Back squat **3 reps @115kg, RPE 9** `[stated, 2026-12-21; 2026-12-22]`. Rest of Session A done `[stated]`. Strava: 53 min, relative effort 12 `[data, Strava 21434554797]`.
+- Beyond plan: none.
+- Capacity: back squat 115kg × 3 at RPE 9, estimated 1RM ~126kg (Epley, ×1.1). Heaviest squat on record; previous best working sets 100kg × 3×5 at RPE 7–8 (4 Dec).
+- Review: Clean test: stopped at RPE 9, on fresh legs after a light weekend. Next block's back squat working sets can be set from ~126kg.
+
+## [2026-12-21] test | Back squat heavy triple — Build wk6
+- Conditions: Monday evening, ran 3km to the gym in the rain, two days after a light Session A (2×5 @90kg) and a 12km run; one day after a light Session B.
+- Result: **115kg × 3 at RPE 9** `[stated, 2026-12-22]` → estimated 1RM **~126kg** (Epley) `[data, calculation]`.
+- First squat e1RM on record; no previous column to compare.
+
+## [2026-12-21] run | Easy — home (Session A)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 17
+distance_km: 3.02
+avg_pace: 5:44
+run_type: easy
+relative_effort: 11
+```
+- Planned: Easy run home.
+- Done: 3.02km in 17:20, 5:44/km, rain, 19:13 `[data, Strava 21434554815]`.
+- Review: Easy, as planned.
