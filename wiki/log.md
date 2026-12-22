@@ -2878,3 +2878,6 @@ relative_effort: 6
 
 ## [2026-12-20] review | Week 5 summary
 - Build week 5 summary in `wiki/blocks/2026-11-build.md`: 41.3km in 6 runs, gym 2/2 (B partial), tests moved to week 6, no quality run. Next: squat test Monday, calf + deadlift Wednesday, threshold retest 26/27 Dec.
+
+## [2026-12-22] model | Session A: knee-drive hold and side plank into the warm-up
+- Jack: the side plank and knee-drive hold are bodyweight, easy, and boring at the end of a session, so they go in the warm-up `[stated, 2026-12-22]`. 2 sets each in the warm-up; Session A now ends with the pull-ups. Block and `programme-session` updated, zip rebuilt.
