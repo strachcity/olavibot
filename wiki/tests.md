@@ -49,13 +49,13 @@ version, so height is approximate.
 | Test | Baseline (Foundations, 28 Oct – 8 Nov 2026, in progress) |
 |---|---|
 | Date | 28 Oct (part 1), 30 Oct (5k), 14 Nov (threshold), 15 Nov (seated calf) |
-| Bodyweight (kg) | 79, gym scale, 15 Nov (not standard conditions) `[stated]` |
+| Bodyweight (kg) | 79, gym scale, 15 Nov (not standard conditions) `[stated]`. 77.3, 23 Dec `[stated]` |
 | Easy pace @ fixed HR | — |
 | Threshold 3×10min — pace / HR | **~4:30 → 4:25 → 4:20/km** (GPS segments), HR ~153 → 160 → 166. Full sentences throughout `[stated]`, so at or below threshold. A floor, not a ceiling. Victoria Park, −1°C, with a partner, paced off his watch; the 4:40–4:50 he thought he ran was wrong `[stated, 2026-11-14]`. **Recoveries were 2 min walking, not jogging** `[stated, 2026-11-14]`. That's slightly easier than the protocol, so keep it the same next time or note the difference |
 | 5k | **21:28** (4:18/km), 30 Oct, Victoria Park. Tired, sore throat, 1km warm-up, first mile 4:07/km then faded; stitch throughout `[data, Strava]` `[stated]`. PB 17:55 (Jan 2025) |
-| Squat e1RM / Deadlift e1RM | Squat **~126kg** from 115kg × 3 at RPE 9, 21 Dec (Build wk6), Epley `[stated, data]`. Deadlift: due 23 Dec |
+| Squat e1RM / Deadlift e1RM | Squat **~126kg** from 115kg × 3 at RPE 9, 21 Dec (Build wk6), Epley `[stated, data]`. Deadlift **~138kg** from 125kg × 3, 23 Dec, Epley; plus a 130kg single `[stated, data]`. RPE not given |
 | Heel raise L / R (reps, height start → end, work) | **40 / 43** reps, box edge, start of Session A. No height or work data. Symmetry 93% on reps. Ended on calf cramp, no Achilles pain `[stated, 2026-10-28]` |
-| Seated calf raise (× bodyweight) | **90kg single = 1.14×** (79kg). Full range, start of Session B, the day after the threshold test. Stopped when reps felt rushed `[stated, 2026-11-15]` |
+| Seated calf raise (× bodyweight) | **90kg single = 1.14×** (79kg). Full range, start of Session B, the day after the threshold test. Stopped when reps felt rushed `[stated, 2026-11-15]`. **Build wk6: 100kg = 1.29×** (77.3kg), 23 Dec, start of Session B, same stop rule `[stated, 2026-12-23]` |
 | Hip flexion (hanging knee raise) | ≥10, a floor not a max: stopped for cold arms `[stated, 2026-10-28]`. Retest after a shoulder warm-up |
 | Hop L / R (cm) | — |
 | Balance L / R (s) | ≥60 / ≥60, eyes closed, hands on hips; hit the 60s cap `[stated, 2026-10-28]`. Next time use a harder version, which counts as a new test |
