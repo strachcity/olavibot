@@ -2934,3 +2934,6 @@ relative_effort: 11
 - Planned: Easy run home.
 - Done: 3.02km in 17:20, 5:44/km, rain, 19:13 `[data, Strava 21434554815]`.
 - Review: Easy, as planned.
+
+## [2026-12-22] block | Build extended to 8 weeks (to 10 Jan)
+- Jack: too many tests in one week, the run test might not happen over Christmas, and 8 weeks is fine if it spreads things out `[stated, 2026-12-20; 2026-12-22]`. Gym tests stay in week 6 (squat 21 Dec done, calf + deadlift 23 Dec); threshold retest moves to Saturday 9 Jan at Victoria Park. Week 7 is a holiday week; block review ~10 Jan.
