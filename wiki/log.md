@@ -2953,3 +2953,23 @@ relative_effort: 11
 - Done: 6.19km in 34:57, 5:39/km, London, 18:25 `[data, Strava 21435349796]`.
 - Beyond plan: none.
 - Review: Easy, as planned. Calf max + deadlift triple tonight.
+
+## [2026-12-23] gym | Session B + calf max and deadlift triple tests — Build wk6 (full gym)
+```yaml
+planned: partial
+achilles_next_am: 0
+beyond_plan: 130kg deadlift single after the triple
+gym: full
+session: B
+reactive_level: 3
+```
+- Planned: Warm-up with Copenhagen 2×20s/side (Nordics dropped for test day `[stated, 2026-12-23]`). Seated calf raise max (ramp, then +5kg singles). Conventional deadlift heavy triple (ramp, triples from 105kg in 5kg jumps, stop at RPE 9). Bench 3×8 + row 3×8 if time.
+- Done: Seated calf raise max **100kg**, the next felt rushed `[stated, 2026-12-23]`. Bodyweight 77.3kg `[stated]`. Conventional deadlift **125kg × 3**, then **130kg × 1** `[stated]`; RPE not given. Bench and row not done: the tests took too long `[stated]`. No Strava activity yet.
+- Beyond plan: a 130kg single after the 125kg triple; the protocol stops at the triple.
+- Capacity: seated calf raise 100kg = **1.29× bodyweight** (was 90kg = 1.14× at 79kg, 15 Nov). Deadlift 125kg × 3 → estimated 1RM ~138kg (Epley); 130kg single, heaviest deadlift on record. Previous best working sets 100kg × 3×5 (conventional) and 105kg × 3×5 (trap bar).
+- Review: Both tests well up: calf +10kg and a lighter body; deadlift triple 25kg over the working load. The 130 single went past the protocol, harmless on a test day, but it means the triple's RPE matters for the estimate. Bench and row dropped, as agreed if short of time.
+
+## [2026-12-23] test | Seated calf raise max and deadlift heavy triple — Build wk6
+- Conditions: Wednesday evening, two days after the squat test, one day after an easy 6km. Copenhagen in the warm-up, no Nordics, no jumps.
+- Seated calf raise: **100kg single** at **77.3kg** bodyweight = **1.29×** `[stated, 2026-12-23]` (baseline 90kg = 1.14× at 79kg, 15 Nov). Stopped when the next rep felt rushed, the same stop rule as before.
+- Conventional deadlift: **125kg × 3** → estimated 1RM **~138kg** (Epley) `[stated, data]`; then 130kg × 1 `[stated]`. RPE of each not given.
