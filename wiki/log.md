@@ -3019,22 +3019,24 @@ run_type: easy
 relative_effort: 17
 ```
 - Planned: Rest or an easy run, as Jack likes (home).
-- Done: 6.01km in 31:39, 5:16/km, 10:25, no route or elevation recorded `[data, Strava 21463933648]`.
-- Review: Numbers only. 5:16 is quicker than the 5:30–6:00 easy band.
+- Done: 6.01km in 31:39, 5:16/km, 10:25, no route or elevation recorded `[data, Strava 21463933648]`. Very low heart rate; run to effort, not pace `[stated, 2026-12-26]`.
+- Review: Easy by effort. The pace band is a guide; effort and HR lead.
+- Corrected 2026-12-26: easy by effort with a very low HR, not quicker than easy (Jack).
 
 ## [2026-12-26] run | Long run 20km, windy, Suffolk — Build wk6
 ```yaml
-planned: partial
+planned: yes
 achilles_next_am: 0
-beyond_plan: 20km against easy 5-10km
+beyond_plan: none
 duration_min: 112
 distance_km: 20.14
 avg_pace: 5:35
 run_type: long
 relative_effort: 64
 ```
-- Planned: Easy run as Jack likes, 5–10km (home).
+- Planned: Boxing Day 20km with parkrun in the middle, Jack's own plan `[stated, 2026-12-26]` (the block suggested easy runs as he likes, 5–10km).
 - Done: 20.14km in 1:52:28 moving (2:25:47 elapsed), 5:35/km, 180m gain, East Suffolk, 08:05, wind 26km/h `[data, Strava 21471442313]`.
-- Beyond plan: double the suggested distance.
+- Beyond plan: none.
 - Capacity: equals the longest run of the block (20.0km, 5 Dec).
-- Review: Numbers only, pending Jack. Inside the spike rule (equal to the 4-week longest), but well over the "5–10km as you like" plan for a holiday week, and two days after the deadlift test.
+- Review: A planned Boxing Day long run, parkrun included, inside the spike rule (equal to the 4-week longest). Two days after the deadlift test.
+- Corrected 2026-12-26: planned by Jack with parkrun in the middle, not over plan (Jack); planned partial → yes, beyond_plan → none.
