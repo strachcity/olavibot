@@ -3041,3 +3041,6 @@ relative_effort: 64
 - Capacity: equals the longest run of the block (20.0km, 5 Dec).
 - Review: A planned Boxing Day long run, parkrun included, inside the spike rule (equal to the 4-week longest). Two days after the deadlift test.
 - Corrected 2026-12-26: planned by Jack with parkrun in the middle, not over plan (Jack); planned partial → yes, beyond_plan → none.
+
+## [2026-12-26] model | Splits checked on every run
+- Jack: check the Strava data for every run, before asking or flagging; don't ask what the data already shows `[stated, 2026-12-26]`. `review-training` now requires the stream (pace splits and HR) for every run, in the Done line. Applied to the 25 and 26 Dec runs.
