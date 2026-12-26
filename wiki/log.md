@@ -2959,12 +2959,14 @@ relative_effort: 11
 planned: partial
 achilles_next_am: 0
 beyond_plan: 130kg deadlift single after the triple
+duration_min: 72
 gym: full
 session: B
 reactive_level: 3
+relative_effort: 9
 ```
 - Planned: Warm-up with Copenhagen 2×20s/side (Nordics dropped for test day `[stated, 2026-12-23]`). Seated calf raise max (ramp, then +5kg singles). Conventional deadlift heavy triple (ramp, triples from 105kg in 5kg jumps, stop at RPE 9). Bench 3×8 + row 3×8 if time.
-- Done: Seated calf raise max **100kg**, the next felt rushed `[stated, 2026-12-23]`. Bodyweight 77.3kg `[stated]`. Conventional deadlift **125kg × 3** at **RPE ~8** `[stated, 2026-12-24]`, then **130kg × 1** `[stated]`. Bench and row not done: the tests took too long `[stated]`. No Strava activity yet.
+- Done: Seated calf raise max **100kg**, the next felt rushed `[stated, 2026-12-23]`. Bodyweight 77.3kg `[stated]`. Conventional deadlift **125kg × 3** at **RPE ~8** `[stated, 2026-12-24]`, then **130kg × 1** `[stated]`. Bench and row not done: the tests took too long `[stated]`. Ran to and from the gym. Strava: 72 min, relative effort 9 `[data, Strava 21447226047]`.
 - Beyond plan: a 130kg single after the 125kg triple; the protocol stops at the triple.
 - Capacity: seated calf raise 100kg = **1.29× bodyweight** (was 90kg = 1.14× at 79kg, 15 Nov). Deadlift 125kg × 3 → estimated 1RM ~138kg (Epley); 130kg single, heaviest deadlift on record. Previous best working sets 100kg × 3×5 (conventional) and 105kg × 3×5 (trap bar).
 - Review: Both tests well up: calf +10kg and a lighter body; deadlift triple 25kg over the working load. The 130 single went past the protocol, harmless on a test day. The triple at RPE ~8 means the ~138kg estimate is, if anything, conservative. Bench and row dropped, as agreed if short of time.
@@ -2974,3 +2976,65 @@ reactive_level: 3
 - Conditions: Wednesday evening, two days after the squat test, one day after an easy 6km. Copenhagen in the warm-up, no Nordics, no jumps.
 - Seated calf raise: **100kg single** at **77.3kg** bodyweight = **1.29×** `[stated, 2026-12-23]` (baseline 90kg = 1.14× at 79kg, 15 Nov). Stopped when the next rep felt rushed, the same stop rule as before.
 - Conventional deadlift: **125kg × 3 at RPE ~8** → estimated 1RM **~138kg** (Epley) `[stated, data]`; then 130kg × 1 `[stated]`.
+
+## [2026-12-23] run | Easy — to gym (tests)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 17
+distance_km: 3.01
+avg_pace: 5:38
+run_type: easy
+relative_effort: 4
+```
+- Planned: Easy run to the gym.
+- Done: 3.01km in 16:56, 5:38/km, 17:40 `[data, Strava 21447226080]`.
+- Review: Easy, as planned.
+
+## [2026-12-23] run | Easy — home (tests)
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 16
+distance_km: 3.01
+avg_pace: 5:28
+run_type: easy
+relative_effort: 4
+```
+- Planned: Easy run home.
+- Done: 3.01km in 16:26, 5:28/km, 19:09 `[data, Strava 21447226222]`.
+- Review: Easy, at the quick edge of the band.
+
+## [2026-12-25] run | Easy 6km, Christmas Day — Build wk6
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+duration_min: 32
+distance_km: 6.01
+avg_pace: 5:16
+run_type: easy
+relative_effort: 17
+```
+- Planned: Rest or an easy run, as Jack likes (home).
+- Done: 6.01km in 31:39, 5:16/km, 10:25, no route or elevation recorded `[data, Strava 21463933648]`.
+- Review: Numbers only. 5:16 is quicker than the 5:30–6:00 easy band.
+
+## [2026-12-26] run | Long run 20km, windy, Suffolk — Build wk6
+```yaml
+planned: partial
+achilles_next_am: 0
+beyond_plan: 20km against easy 5-10km
+duration_min: 112
+distance_km: 20.14
+avg_pace: 5:35
+run_type: long
+relative_effort: 64
+```
+- Planned: Easy run as Jack likes, 5–10km (home).
+- Done: 20.14km in 1:52:28 moving (2:25:47 elapsed), 5:35/km, 180m gain, East Suffolk, 08:05, wind 26km/h `[data, Strava 21471442313]`.
+- Beyond plan: double the suggested distance.
+- Capacity: equals the longest run of the block (20.0km, 5 Dec).
+- Review: Numbers only, pending Jack. Inside the spike rule (equal to the 4-week longest), but well over the "5–10km as you like" plan for a holiday week, and two days after the deadlift test.
