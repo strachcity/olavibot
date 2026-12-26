@@ -117,6 +117,10 @@ rewrite history.
 Critical and useful, not cheerleading.
 - Against the plan: did he stay under the ceiling? If not, name it plainly.
 - Anything the data shows he didn't say (pace drifted into the grey zone, HR high for easy).
+- **Check the splits on every run, before writing anything** `[stated, 2026-12-26]`. Pull
+  the Strava stream (time, distance, heart_rate; altitude if hilly) for every run, work out the
+  km splits and the HR range, and put them in the Done line. Never ask Jack anything the data
+  can answer, such as whether a parkrun or a section was hard. Ask only what the data can't show.
 - **Ask before explaining it** `[stated, 2026-11-07]`. When HR, pace or distance looks off,
   check the splits first (Strava streams: HR against altitude and pace), then ask Jack what
   happened before writing a cause or a verdict into the review. Hills, stairs, heat, stops and
