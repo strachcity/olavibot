@@ -3044,3 +3044,6 @@ relative_effort: 64
 
 ## [2026-12-26] model | Splits checked on every run
 - Jack: check the Strava data for every run, before asking or flagging; don't ask what the data already shows `[stated, 2026-12-26]`. `review-training` now requires the stream (pace splits and HR) for every run, in the Done line. Applied to the 25 and 26 Dec runs.
+
+## [2026-12-27] block | Build wk7 planned
+- Easy run up to 10km Monday `[stated, 2026-12-27]`, rest Tuesday, Session A Wednesday with loads from the tests (back squat 102.5kg), tempo Thursday morning, rest New Year's Day, long run 16–18km Saturday, Session B Sunday (deadlift 107.5kg, seated calf 55kg). ~38–46km. Pushed to the Running calendar.
