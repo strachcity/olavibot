@@ -3047,3 +3047,19 @@ relative_effort: 64
 
 ## [2026-12-27] block | Build wk7 planned
 - Easy run up to 10km Monday `[stated, 2026-12-27]`, rest Tuesday, Session A Wednesday with loads from the tests (back squat 102.5kg), tempo Thursday morning, rest New Year's Day, long run 16–18km Saturday, Session B Sunday (deadlift 107.5kg, seated calf 55kg). ~38–46km. Pushed to the Running calendar.
+
+## [2026-12-28] run | Easy 12km, Suffolk — Build wk7
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: 2km extra to get home
+duration_min: 74
+distance_km: 12.01
+avg_pace: 6:11
+run_type: easy
+relative_effort: 29
+```
+- Planned: Easy run, up to 10km `[stated, 2026-12-27]`.
+- Done: 12.01km in 1:14:19 moving (1:33:11 elapsed, two stops), 6:11/km, 82m gain, East Suffolk, 14:42, wind 26km/h `[data, Strava 21499426285]`. A bit longer to get home `[stated, 2026-12-28]`. Stream: first 3km ~5:30/km, HR 133–143; km 4–9 ~6:10–6:40/km, HR mostly 110–130; last ~3km ~5:15/km, HR 140–150 `[data, Strava stream]`.
+- Beyond plan: 2km over the 10km, to get home.
+- Review: Easy throughout by HR, very easy in the middle. Rest tomorrow; Session A Wednesday.
