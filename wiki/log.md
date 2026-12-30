@@ -3063,3 +3063,22 @@ relative_effort: 29
 - Done: 12.01km in 1:14:19 moving (1:33:11 elapsed, two stops), 6:11/km, 82m gain, East Suffolk, 14:42, wind 26km/h `[data, Strava 21499426285]`. A bit longer to get home `[stated, 2026-12-28]`. Stream: first 3km ~5:30/km, HR 133–143; km 4–9 ~6:10–6:40/km, HR mostly 110–130; last ~3km ~5:15/km, HR 140–150 `[data, Strava stream]`.
 - Beyond plan: 2km over the 10km, to get home.
 - Review: Easy throughout by HR, very easy in the middle. Rest tomorrow; Session A Wednesday.
+
+## [2026-12-29] rest | Rest day — Build wk7
+```yaml
+planned: yes
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Rest (no run on the 29th `[stated, 2026-12-27]`).
+- Done: Rest. No Strava activity `[data, Strava]`.
+
+## [2026-12-30] rest | Rest day, unwell — Build wk7
+```yaml
+planned: no
+achilles_next_am: 0
+beyond_plan: none
+```
+- Planned: Session A (back squat 102.5kg 3×5).
+- Done: Rest, feeling unwell `[stated, 2026-12-30]`.
+- Review: Right call. Session A to be placed once he's well; the block's illness trigger keeps running easy until then.
