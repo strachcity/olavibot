@@ -3082,3 +3082,6 @@ beyond_plan: none
 - Planned: Session A (back squat 102.5kg 3×5).
 - Done: Rest, feeling unwell `[stated, 2026-12-30]`.
 - Review: Right call. Session A to be placed once he's well; the block's illness trigger keeps running easy until then.
+
+## [2026-12-30] block | Build wk7 adjusted for illness
+- Unwell; week adjusted at Jack's request `[stated, 2026-12-30]`. Thursday easy up to 6km or rest (no tempo), Friday rest, Saturday run to the gym + Session A + ~12km easy, Sunday Session B as planned. All only if well. Calendar updated.
